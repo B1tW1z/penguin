@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#121212" />
+      <stop offset="100%" stop-color="#050505" />
+    </linearGradient>
+    <pattern id="shelves" width="200" height="160" patternUnits="userSpaceOnUse">
+      <rect width="200" height="160" fill="none" />
+      <rect x="0" y="130" width="200" height="4" fill="#f26419" fill-opacity="0.3" />
+      <rect x="10" y="48" width="16" height="82" fill="#f3f4f6" fill-opacity="0.16" />
+      <rect x="30" y="58" width="13" height="72" fill="#f3f4f6" fill-opacity="0.12" />
+      <rect x="46" y="44" width="19" height="86" fill="#f3f4f6" fill-opacity="0.18" />
+      <rect x="69" y="53" width="14" height="77" fill="#f3f4f6" fill-opacity="0.11" />
+      <rect x="86" y="61" width="11" height="69" fill="#f3f4f6" fill-opacity="0.15" />
+      <rect x="101" y="47" width="17" height="83" fill="#f3f4f6" fill-opacity="0.13" />
+      <rect x="122" y="56" width="15" height="74" fill="#f3f4f6" fill-opacity="0.17" />
+      <rect x="141" y="42" width="18" height="88" fill="#f3f4f6" fill-opacity="0.1" />
+      <rect x="163" y="59" width="12" height="71" fill="#f3f4f6" fill-opacity="0.14" />
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)" />
+  <rect width="1600" height="900" fill="url(#shelves)" opacity="0.7" />
+  <circle cx="1280" cy="180" r="240" fill="#f26419" fill-opacity="0.08" />
+</svg>

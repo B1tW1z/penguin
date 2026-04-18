@@ -1,0 +1,1522 @@
+[
+  {
+    "id": 1,
+    "title": "Mrs Rosie and the Priest",
+    "author": "Giovanni Boccaccio",
+    "isbn": "9780141391001",
+    "year": 737,
+    "description": "A compact classic centered on Mrs Rosie and the Priest, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "rebellious",
+      "dreamy"
+    ],
+    "tags": [
+      "satire",
+      "travel"
+    ],
+    "intensity": 4,
+    "weirdness": 8,
+    "cover": "https://covers.openlibrary.org/b/id/14181689-L.jpg"
+  },
+  {
+    "id": 2,
+    "title": "As kingfishers catch fire",
+    "author": "Gerard Manley Hopkins",
+    "isbn": "9780141391002",
+    "year": 774,
+    "description": "A compact classic centered on As kingfishers catch fire, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "haunting",
+      "philosophical"
+    ],
+    "tags": [
+      "poetry",
+      "love"
+    ],
+    "intensity": 7,
+    "weirdness": 5,
+    "cover": "https://covers.openlibrary.org/b/id/11591157-L.jpg"
+  },
+  {
+    "id": 3,
+    "title": "The Saga of Gunnlaug Serpent-tongue",
+    "author": "Anon",
+    "isbn": "9780141391003",
+    "year": 811,
+    "description": "A compact classic centered on The Saga of Gunnlaug Serpent-tongue, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "wry",
+      "tender"
+    ],
+    "tags": [
+      "politics",
+      "war"
+    ],
+    "intensity": 10,
+    "weirdness": 2,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThe%20Saga%20of%20Gunnlaug%20Serpent-tongue%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EAnon%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 4,
+    "title": "On Murder Considered as One of the Fine Arts",
+    "author": "Thomas De Quincey",
+    "isbn": "9780141391004",
+    "year": 848,
+    "description": "A compact classic centered on On Murder Considered as One of the Fine Arts, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "dreamy",
+      "grim"
+    ],
+    "tags": [
+      "folklore",
+      "society"
+    ],
+    "intensity": 3,
+    "weirdness": 9,
+    "cover": "https://covers.openlibrary.org/b/id/1800939-L.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Aphorisms on Love and Hate",
+    "author": "Friedrich Nietzsche",
+    "isbn": "9780141391005",
+    "year": 885,
+    "description": "A compact classic centered on Aphorisms on Love and Hate, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "philosophical",
+      "playful"
+    ],
+    "tags": [
+      "ghost",
+      "fable"
+    ],
+    "intensity": 6,
+    "weirdness": 6,
+    "cover": "https://covers.openlibrary.org/b/id/11589780-L.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Traffic",
+    "author": "John Ruskin",
+    "isbn": "9780141391006",
+    "year": 922,
+    "description": "A compact classic centered on Traffic, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "tender",
+      "mystical"
+    ],
+    "tags": [
+      "travel",
+      "tragedy"
+    ],
+    "intensity": 9,
+    "weirdness": 3,
+    "cover": "https://covers.openlibrary.org/b/id/12700907-L.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Wailing Ghosts",
+    "author": "Pu Songling",
+    "isbn": "9780141391007",
+    "year": 959,
+    "description": "A compact classic centered on Wailing Ghosts, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "grim",
+      "melancholic"
+    ],
+    "tags": [
+      "love",
+      "myth"
+    ],
+    "intensity": 2,
+    "weirdness": 10,
+    "cover": "https://covers.openlibrary.org/b/id/9151173-L.jpg"
+  },
+  {
+    "id": 8,
+    "title": "A Modest Proposal",
+    "author": "Jonathan Swift",
+    "isbn": "9780141391008",
+    "year": 996,
+    "description": "A compact classic centered on A Modest Proposal, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "playful",
+      "rebellious"
+    ],
+    "tags": [
+      "war",
+      "satire"
+    ],
+    "intensity": 5,
+    "weirdness": 7,
+    "cover": "https://covers.openlibrary.org/b/id/10843559-L.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Three Tang Dynasty Poets",
+    "author": "Anon",
+    "isbn": "9780141391009",
+    "year": 1033,
+    "description": "A compact classic centered on Three Tang Dynasty Poets, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "mystical",
+      "haunting"
+    ],
+    "tags": [
+      "society",
+      "poetry"
+    ],
+    "intensity": 8,
+    "weirdness": 4,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThree%20Tang%20Dynasty%20Poets%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EAnon%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 10,
+    "title": "On the Beach at Night Alone",
+    "author": "Walt Whitman",
+    "isbn": "9780141391010",
+    "year": 1070,
+    "description": "A compact classic centered on On the Beach at Night Alone, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "melancholic",
+      "wry"
+    ],
+    "tags": [
+      "fable",
+      "politics"
+    ],
+    "intensity": 1,
+    "weirdness": 1,
+    "cover": "https://covers.openlibrary.org/b/id/11689579-L.jpg"
+  },
+  {
+    "id": 11,
+    "title": "A Cup of Sake Beneath the Cherry Trees",
+    "author": "Kenkō",
+    "isbn": "9780141391011",
+    "year": 1107,
+    "description": "A compact classic centered on A Cup of Sake Beneath the Cherry Trees, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "rebellious",
+      "dreamy"
+    ],
+    "tags": [
+      "tragedy",
+      "folklore"
+    ],
+    "intensity": 4,
+    "weirdness": 8,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EA%20Cup%20of%20Sake%20Beneath%20the%20Cherry%20Trees%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EKenk%C5%8D%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 12,
+    "title": "How to Use Your Enemies",
+    "author": "Baltasar Gracián",
+    "isbn": "9780141391012",
+    "year": 1144,
+    "description": "A compact classic centered on How to Use Your Enemies, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "haunting",
+      "philosophical"
+    ],
+    "tags": [
+      "myth",
+      "ghost"
+    ],
+    "intensity": 7,
+    "weirdness": 5,
+    "cover": "https://covers.openlibrary.org/b/id/8944869-L.jpg"
+  },
+  {
+    "id": 13,
+    "title": "The Eve of St Agnes",
+    "author": "John Keats",
+    "isbn": "9780141391013",
+    "year": 1181,
+    "description": "A compact classic centered on The Eve of St Agnes, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "wry",
+      "tender"
+    ],
+    "tags": [
+      "satire",
+      "travel"
+    ],
+    "intensity": 10,
+    "weirdness": 2,
+    "cover": "https://covers.openlibrary.org/b/id/5941448-L.jpg"
+  },
+  {
+    "id": 14,
+    "title": "Woman Much Missed",
+    "author": "Thomas Hardy",
+    "isbn": "9780141391014",
+    "year": 1218,
+    "description": "A compact classic centered on Woman Much Missed, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "dreamy",
+      "grim"
+    ],
+    "tags": [
+      "poetry",
+      "love"
+    ],
+    "intensity": 3,
+    "weirdness": 9,
+    "cover": "https://covers.openlibrary.org/b/id/10565197-L.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Femme Fatale",
+    "author": "Guy de Maupassant",
+    "isbn": "9780141391015",
+    "year": 1255,
+    "description": "A compact classic centered on Femme Fatale, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "philosophical",
+      "playful"
+    ],
+    "tags": [
+      "politics",
+      "war"
+    ],
+    "intensity": 6,
+    "weirdness": 6,
+    "cover": "https://covers.openlibrary.org/b/id/8944874-L.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Travels in the Land of Serpents and Pearls",
+    "author": "Marco Polo",
+    "isbn": "9780141391016",
+    "year": 1292,
+    "description": "A compact classic centered on Travels in the Land of Serpents and Pearls, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "tender",
+      "mystical"
+    ],
+    "tags": [
+      "folklore",
+      "society"
+    ],
+    "intensity": 9,
+    "weirdness": 3,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3ETravels%20in%20the%20Land%20of%20Serpents%20and%20Pearls%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EMarco%20Polo%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 17,
+    "title": "Caligula",
+    "author": "Suetonius",
+    "isbn": "9780141391017",
+    "year": 1329,
+    "description": "A compact classic centered on Caligula, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "grim",
+      "melancholic"
+    ],
+    "tags": [
+      "ghost",
+      "fable"
+    ],
+    "intensity": 2,
+    "weirdness": 10,
+    "cover": "https://covers.openlibrary.org/b/id/6455891-L.jpg"
+  },
+  {
+    "id": 18,
+    "title": "Jason and Medea",
+    "author": "Apollonius of Rhodes",
+    "isbn": "9780141391018",
+    "year": 1366,
+    "description": "A compact classic centered on Jason and Medea, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "playful",
+      "rebellious"
+    ],
+    "tags": [
+      "travel",
+      "tragedy"
+    ],
+    "intensity": 5,
+    "weirdness": 7,
+    "cover": "https://covers.openlibrary.org/b/id/11658103-L.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Olalla",
+    "author": "Robert Louis Stevenson",
+    "isbn": "9780141391019",
+    "year": 1403,
+    "description": "A compact classic centered on Olalla, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "mystical",
+      "haunting"
+    ],
+    "tags": [
+      "love",
+      "myth"
+    ],
+    "intensity": 8,
+    "weirdness": 4,
+    "cover": "https://covers.openlibrary.org/b/id/14777864-L.jpg"
+  },
+  {
+    "id": 20,
+    "title": "The Communist Manifesto",
+    "author": "Karl Marx and Friedrich Engels",
+    "isbn": "9780141391020",
+    "year": 1440,
+    "description": "A compact classic centered on The Communist Manifesto, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "melancholic",
+      "wry"
+    ],
+    "tags": [
+      "war",
+      "satire"
+    ],
+    "intensity": 1,
+    "weirdness": 1,
+    "cover": "https://m.media-amazon.com/images/I/613DjYLlQpL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": 21,
+    "title": "Trimalchio's Feast",
+    "author": "Petronius",
+    "isbn": "9780141391021",
+    "year": 1477,
+    "description": "A compact classic centered on Trimalchio's Feast, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "rebellious",
+      "dreamy"
+    ],
+    "tags": [
+      "society",
+      "poetry"
+    ],
+    "intensity": 4,
+    "weirdness": 8,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3ETrimalchio's%20Feast%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EPetronius%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 22,
+    "title": "How a Ghastly Story Was Brought to Light",
+    "author": "Johann Peter Hebel",
+    "isbn": "9780141391022",
+    "year": 1514,
+    "description": "A compact classic centered on How a Ghastly Story Was Brought to Light, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "haunting",
+      "philosophical"
+    ],
+    "tags": [
+      "fable",
+      "politics"
+    ],
+    "intensity": 7,
+    "weirdness": 5,
+    "cover": "https://covers.openlibrary.org/b/id/8944871-L.jpg"
+  },
+  {
+    "id": 23,
+    "title": "The Tinder Box",
+    "author": "Hans Christian Andersen",
+    "isbn": "9780141391023",
+    "year": 1551,
+    "description": "A compact classic centered on The Tinder Box, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "wry",
+      "tender"
+    ],
+    "tags": [
+      "tragedy",
+      "folklore"
+    ],
+    "intensity": 10,
+    "weirdness": 2,
+    "cover": "https://covers.openlibrary.org/b/id/10814138-L.jpg"
+  },
+  {
+    "id": 24,
+    "title": "The Gate of the Hundred Sorrows",
+    "author": "Rudyard Kipling",
+    "isbn": "9780141391024",
+    "year": 1588,
+    "description": "A compact classic centered on The Gate of the Hundred Sorrows, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "dreamy",
+      "grim"
+    ],
+    "tags": [
+      "myth",
+      "ghost"
+    ],
+    "intensity": 3,
+    "weirdness": 9,
+    "cover": "https://covers.openlibrary.org/b/id/11081828-L.jpg"
+  },
+  {
+    "id": 25,
+    "title": "Circles of Hell",
+    "author": "Dante Alighieri",
+    "isbn": "9780141391025",
+    "year": 1625,
+    "description": "A compact classic centered on Circles of Hell, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "philosophical",
+      "playful"
+    ],
+    "tags": [
+      "satire",
+      "travel"
+    ],
+    "intensity": 6,
+    "weirdness": 6,
+    "cover": "https://covers.openlibrary.org/b/id/11604517-L.jpg"
+  },
+  {
+    "id": 26,
+    "title": "Of Street Piemen",
+    "author": "Henry Mayhew",
+    "isbn": "9780141391026",
+    "year": 1662,
+    "description": "A compact classic centered on Of Street Piemen, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "tender",
+      "mystical"
+    ],
+    "tags": [
+      "poetry",
+      "love"
+    ],
+    "intensity": 9,
+    "weirdness": 3,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EOf%20Street%20Piemen%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EHenry%20Mayhew%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 27,
+    "title": "The nightingales are drunk",
+    "author": "Hafez",
+    "isbn": "9780141391027",
+    "year": 1699,
+    "description": "A compact classic centered on The nightingales are drunk, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "grim",
+      "melancholic"
+    ],
+    "tags": [
+      "politics",
+      "war"
+    ],
+    "intensity": 2,
+    "weirdness": 10,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThe%20nightingales%20are%20drunk%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EHafez%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 28,
+    "title": "The Wife of Bath",
+    "author": "Geoffrey Chaucer",
+    "isbn": "9780141391028",
+    "year": 1736,
+    "description": "A compact classic centered on The Wife of Bath, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "playful",
+      "rebellious"
+    ],
+    "tags": [
+      "folklore",
+      "society"
+    ],
+    "intensity": 5,
+    "weirdness": 7,
+    "cover": "https://covers.openlibrary.org/b/id/10339031-L.jpg"
+  },
+  {
+    "id": 29,
+    "title": "How We Weep and Laugh at the Same Thing",
+    "author": "Michel de Montaigne",
+    "isbn": "9780141391029",
+    "year": 1773,
+    "description": "A compact classic centered on How We Weep and Laugh at the Same Thing, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "mystical",
+      "haunting"
+    ],
+    "tags": [
+      "ghost",
+      "fable"
+    ],
+    "intensity": 8,
+    "weirdness": 4,
+    "cover": "https://covers.openlibrary.org/b/id/11649008-L.jpg"
+  },
+  {
+    "id": 30,
+    "title": "The Terrors of the Night",
+    "author": "Thomas Nashe",
+    "isbn": "9780141391030",
+    "year": 1810,
+    "description": "A compact classic centered on The Terrors of the Night, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "melancholic",
+      "wry"
+    ],
+    "tags": [
+      "travel",
+      "tragedy"
+    ],
+    "intensity": 1,
+    "weirdness": 1,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThe%20Terrors%20of%20the%20Night%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EThomas%20Nashe%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 31,
+    "title": "The Tell-Tale Heart",
+    "author": "Edgar Allan Poe",
+    "isbn": "9780141391031",
+    "year": 1847,
+    "description": "A compact classic centered on The Tell-Tale Heart, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "rebellious",
+      "dreamy"
+    ],
+    "tags": [
+      "love",
+      "myth"
+    ],
+    "intensity": 4,
+    "weirdness": 8,
+    "cover": "https://covers.openlibrary.org/b/id/11851436-L.jpg"
+  },
+  {
+    "id": 32,
+    "title": "A Hippo Banquet",
+    "author": "Mary Kingsley",
+    "isbn": "9780141391032",
+    "year": 1884,
+    "description": "A compact classic centered on A Hippo Banquet, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "haunting",
+      "philosophical"
+    ],
+    "tags": [
+      "war",
+      "satire"
+    ],
+    "intensity": 7,
+    "weirdness": 5,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EA%20Hippo%20Banquet%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EMary%20Kingsley%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 33,
+    "title": "The Beautifull Cassandra",
+    "author": "Jane Austen",
+    "isbn": "9780141391033",
+    "year": 1921,
+    "description": "A compact classic centered on The Beautifull Cassandra, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "wry",
+      "tender"
+    ],
+    "tags": [
+      "society",
+      "poetry"
+    ],
+    "intensity": 10,
+    "weirdness": 2,
+    "cover": "https://covers.openlibrary.org/b/id/12645117-L.jpg"
+  },
+  {
+    "id": 34,
+    "title": "Gooseberries",
+    "author": "Anton Chekhov",
+    "isbn": "9780141391034",
+    "year": 1958,
+    "description": "A compact classic centered on Gooseberries, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "dreamy",
+      "grim"
+    ],
+    "tags": [
+      "fable",
+      "politics"
+    ],
+    "intensity": 3,
+    "weirdness": 9,
+    "cover": "https://covers.openlibrary.org/b/id/7318125-L.jpg"
+  },
+  {
+    "id": 35,
+    "title": "Well, they are gone, and here must I remain",
+    "author": "Samuel Taylor Coleridge",
+    "isbn": "9780141391035",
+    "year": 1995,
+    "description": "A compact classic centered on Well, they are gone, and here must I remain, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "philosophical",
+      "playful"
+    ],
+    "tags": [
+      "tragedy",
+      "folklore"
+    ],
+    "intensity": 6,
+    "weirdness": 6,
+    "cover": "https://m.media-amazon.com/images/I/61FnYIX-t0L._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": 36,
+    "title": "Sketchy, Doubtful, Incomplete Jottings",
+    "author": "Johann Wolfgang von Goethe",
+    "isbn": "9780141391036",
+    "year": 732,
+    "description": "A compact classic centered on Sketchy, Doubtful, Incomplete Jottings, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "tender",
+      "mystical"
+    ],
+    "tags": [
+      "myth",
+      "ghost"
+    ],
+    "intensity": 9,
+    "weirdness": 3,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3ESketchy%2C%20Doubtful%2C%20Incomplete%20Jottings%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EJohann%20Wolfgang%20von%20Goethe%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 37,
+    "title": "The Great Winglebury Duel",
+    "author": "Charles Dickens",
+    "isbn": "9780141391037",
+    "year": 769,
+    "description": "A compact classic centered on The Great Winglebury Duel, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "grim",
+      "melancholic"
+    ],
+    "tags": [
+      "satire",
+      "travel"
+    ],
+    "intensity": 2,
+    "weirdness": 10,
+    "cover": "https://covers.openlibrary.org/b/id/8944885-L.jpg"
+  },
+  {
+    "id": 38,
+    "title": "The Maldive Shark",
+    "author": "Herman Melville",
+    "isbn": "9780141391038",
+    "year": 806,
+    "description": "A compact classic centered on The Maldive Shark, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "playful",
+      "rebellious"
+    ],
+    "tags": [
+      "poetry",
+      "love"
+    ],
+    "intensity": 5,
+    "weirdness": 7,
+    "cover": "https://covers.openlibrary.org/b/id/8944958-L.jpg"
+  },
+  {
+    "id": 39,
+    "title": "The Old Nurse's Story",
+    "author": "Elizabeth Gaskell",
+    "isbn": "9780141391039",
+    "year": 843,
+    "description": "A compact classic centered on The Old Nurse's Story, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "mystical",
+      "haunting"
+    ],
+    "tags": [
+      "politics",
+      "war"
+    ],
+    "intensity": 8,
+    "weirdness": 4,
+    "cover": "https://covers.openlibrary.org/b/id/2795875-L.jpg"
+  },
+  {
+    "id": 40,
+    "title": "The Steel Flea",
+    "author": "Nikolay Leskov",
+    "isbn": "9780141391040",
+    "year": 880,
+    "description": "A compact classic centered on The Steel Flea, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "melancholic",
+      "wry"
+    ],
+    "tags": [
+      "folklore",
+      "society"
+    ],
+    "intensity": 1,
+    "weirdness": 1,
+    "cover": "https://covers.openlibrary.org/b/id/8944867-L.jpg"
+  },
+  {
+    "id": 41,
+    "title": "The Atheist's Mass",
+    "author": "Honoré de Balzac",
+    "isbn": "9780141391041",
+    "year": 917,
+    "description": "A compact classic centered on The Atheist's Mass, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "rebellious",
+      "dreamy"
+    ],
+    "tags": [
+      "ghost",
+      "fable"
+    ],
+    "intensity": 4,
+    "weirdness": 8,
+    "cover": "https://covers.openlibrary.org/b/id/1831812-L.jpg"
+  },
+  {
+    "id": 42,
+    "title": "The Yellow Wall-Paper",
+    "author": "Charlotte Perkins Gilman",
+    "isbn": "9780141391042",
+    "year": 954,
+    "description": "A compact classic centered on The Yellow Wall-Paper, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "haunting",
+      "philosophical"
+    ],
+    "tags": [
+      "travel",
+      "tragedy"
+    ],
+    "intensity": 7,
+    "weirdness": 5,
+    "cover": "https://covers.openlibrary.org/b/id/119237-L.jpg"
+  },
+  {
+    "id": 43,
+    "title": "Remember, Body...",
+    "author": "C.P. Cavafy",
+    "isbn": "9780141391043",
+    "year": 991,
+    "description": "A compact classic centered on Remember, Body..., balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "wry",
+      "tender"
+    ],
+    "tags": [
+      "love",
+      "myth"
+    ],
+    "intensity": 10,
+    "weirdness": 2,
+    "cover": "https://covers.openlibrary.org/b/id/9151179-L.jpg"
+  },
+  {
+    "id": 44,
+    "title": "The Meek One",
+    "author": "Fyodor Dostoevsky",
+    "isbn": "9780141391044",
+    "year": 1028,
+    "description": "A compact classic centered on The Meek One, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "dreamy",
+      "grim"
+    ],
+    "tags": [
+      "war",
+      "satire"
+    ],
+    "intensity": 3,
+    "weirdness": 9,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThe%20Meek%20One%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EFyodor%20Dostoevsky%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 45,
+    "title": "A Simple Heart",
+    "author": "Gustave Flaubert",
+    "isbn": "9780141391045",
+    "year": 1065,
+    "description": "A compact classic centered on A Simple Heart, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "philosophical",
+      "playful"
+    ],
+    "tags": [
+      "society",
+      "poetry"
+    ],
+    "intensity": 6,
+    "weirdness": 6,
+    "cover": "https://m.media-amazon.com/images/I/81b4yjN74IL._AC_UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": 46,
+    "title": "The Nose",
+    "author": "Nikolai Gogol",
+    "isbn": "9780141391046",
+    "year": 1102,
+    "description": "A compact classic centered on The Nose, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "tender",
+      "mystical"
+    ],
+    "tags": [
+      "fable",
+      "politics"
+    ],
+    "intensity": 9,
+    "weirdness": 3,
+    "cover": "https://covers.openlibrary.org/b/id/1826768-L.jpg"
+  },
+  {
+    "id": 47,
+    "title": "The Great Fire of London",
+    "author": "Samuel Pepys",
+    "isbn": "9780141391047",
+    "year": 1139,
+    "description": "A compact classic centered on The Great Fire of London, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "grim",
+      "melancholic"
+    ],
+    "tags": [
+      "tragedy",
+      "folklore"
+    ],
+    "intensity": 2,
+    "weirdness": 10,
+    "cover": "https://covers.openlibrary.org/b/id/13098651-L.jpg"
+  },
+  {
+    "id": 48,
+    "title": "The Reckoning",
+    "author": "Edith Wharton",
+    "isbn": "9780141391048",
+    "year": 1176,
+    "description": "A compact classic centered on The Reckoning, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "playful",
+      "rebellious"
+    ],
+    "tags": [
+      "myth",
+      "ghost"
+    ],
+    "intensity": 5,
+    "weirdness": 7,
+    "cover": "https://covers.openlibrary.org/b/id/2795995-L.jpg"
+  },
+  {
+    "id": 49,
+    "title": "The Figure in the Carpet",
+    "author": "Henry James",
+    "isbn": "9780141391049",
+    "year": 1213,
+    "description": "A compact classic centered on The Figure in the Carpet, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "mystical",
+      "haunting"
+    ],
+    "tags": [
+      "satire",
+      "travel"
+    ],
+    "intensity": 8,
+    "weirdness": 4,
+    "cover": "https://covers.openlibrary.org/b/id/2821362-L.jpg"
+  },
+  {
+    "id": 50,
+    "title": "Anthem for Doomed Youth",
+    "author": "Wilfred Owen",
+    "isbn": "9780141391050",
+    "year": 1250,
+    "description": "A compact classic centered on Anthem for Doomed Youth, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "melancholic",
+      "wry"
+    ],
+    "tags": [
+      "poetry",
+      "love"
+    ],
+    "intensity": 1,
+    "weirdness": 1,
+    "cover": "https://covers.openlibrary.org/b/id/13068027-L.jpg"
+  },
+  {
+    "id": 51,
+    "title": "My Dearest Father",
+    "author": "Wolfgang Amadeus Mozart",
+    "isbn": "9780141391051",
+    "year": 1287,
+    "description": "A compact classic centered on My Dearest Father, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "rebellious",
+      "dreamy"
+    ],
+    "tags": [
+      "politics",
+      "war"
+    ],
+    "intensity": 4,
+    "weirdness": 8,
+    "cover": "https://covers.openlibrary.org/b/id/8944894-L.jpg"
+  },
+  {
+    "id": 52,
+    "title": "Socrates' Defence",
+    "author": "Plato",
+    "isbn": "9780141391052",
+    "year": 1324,
+    "description": "A compact classic centered on Socrates' Defence, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "haunting",
+      "philosophical"
+    ],
+    "tags": [
+      "folklore",
+      "society"
+    ],
+    "intensity": 7,
+    "weirdness": 5,
+    "cover": "https://covers.openlibrary.org/b/id/14409315-L.jpg"
+  },
+  {
+    "id": 53,
+    "title": "Goblin Market",
+    "author": "Christina Rossetti",
+    "isbn": "9780141391053",
+    "year": 1361,
+    "description": "A compact classic centered on Goblin Market, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "wry",
+      "tender"
+    ],
+    "tags": [
+      "ghost",
+      "fable"
+    ],
+    "intensity": 10,
+    "weirdness": 2,
+    "cover": "https://covers.openlibrary.org/b/id/599820-L.jpg"
+  },
+  {
+    "id": 54,
+    "title": "Sindbad the Sailor",
+    "author": "Anon",
+    "isbn": "9780141391054",
+    "year": 1398,
+    "description": "A compact classic centered on Sindbad the Sailor, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "dreamy",
+      "grim"
+    ],
+    "tags": [
+      "travel",
+      "tragedy"
+    ],
+    "intensity": 3,
+    "weirdness": 9,
+    "cover": "https://covers.openlibrary.org/b/id/11714080-L.jpg"
+  },
+  {
+    "id": 55,
+    "title": "Antigone",
+    "author": "Sophocles",
+    "isbn": "9780141391055",
+    "year": 1435,
+    "description": "A compact classic centered on Antigone, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "philosophical",
+      "playful"
+    ],
+    "tags": [
+      "love",
+      "myth"
+    ],
+    "intensity": 6,
+    "weirdness": 6,
+    "cover": "https://covers.openlibrary.org/b/id/125384-L.jpg"
+  },
+  {
+    "id": 56,
+    "title": "The Life of a Stupid Man",
+    "author": "Ryunosuke Akutagawa",
+    "isbn": "9780141391056",
+    "year": 1472,
+    "description": "A compact classic centered on The Life of a Stupid Man, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "tender",
+      "mystical"
+    ],
+    "tags": [
+      "war",
+      "satire"
+    ],
+    "intensity": 9,
+    "weirdness": 3,
+    "cover": "https://covers.openlibrary.org/b/id/9151162-L.jpg"
+  },
+  {
+    "id": 57,
+    "title": "How Much Land Does a Man Need?",
+    "author": "Leo Tolstoy",
+    "isbn": "9780141391057",
+    "year": 1509,
+    "description": "A compact classic centered on How Much Land Does a Man Need?, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "grim",
+      "melancholic"
+    ],
+    "tags": [
+      "society",
+      "poetry"
+    ],
+    "intensity": 2,
+    "weirdness": 10,
+    "cover": "https://covers.openlibrary.org/b/id/12031152-L.jpg"
+  },
+  {
+    "id": 58,
+    "title": "Leonardo da Vinci",
+    "author": "Giorgio Vasari",
+    "isbn": "9780141391058",
+    "year": 1546,
+    "description": "A compact classic centered on Leonardo da Vinci, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "playful",
+      "rebellious"
+    ],
+    "tags": [
+      "fable",
+      "politics"
+    ],
+    "intensity": 5,
+    "weirdness": 7,
+    "cover": "https://shop.getty.edu/cdn/shop/products/LivesofdaVinci_1200x.jpg?v=1598978410"
+  },
+  {
+    "id": 59,
+    "title": "Lord Arthur Savile's Crime",
+    "author": "Oscar Wilde",
+    "isbn": "9780141391059",
+    "year": 1583,
+    "description": "A compact classic centered on Lord Arthur Savile's Crime, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "mystical",
+      "haunting"
+    ],
+    "tags": [
+      "tragedy",
+      "folklore"
+    ],
+    "intensity": 8,
+    "weirdness": 4,
+    "cover": "https://covers.openlibrary.org/b/id/93001-L.jpg"
+  },
+  {
+    "id": 60,
+    "title": "The Old Man of the Moon",
+    "author": "Shen Fu",
+    "isbn": "9780141391060",
+    "year": 1620,
+    "description": "A compact classic centered on The Old Man of the Moon, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "melancholic",
+      "wry"
+    ],
+    "tags": [
+      "myth",
+      "ghost"
+    ],
+    "intensity": 1,
+    "weirdness": 1,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThe%20Old%20Man%20of%20the%20Moon%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EShen%20Fu%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 61,
+    "title": "The Dolphins, the Whales and the Gudgeon",
+    "author": "Aesop",
+    "isbn": "9780141391061",
+    "year": 1657,
+    "description": "A compact classic centered on The Dolphins, the Whales and the Gudgeon, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "rebellious",
+      "dreamy"
+    ],
+    "tags": [
+      "satire",
+      "travel"
+    ],
+    "intensity": 4,
+    "weirdness": 8,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThe%20Dolphins%2C%20the%20Whales%20and%20the%20Gudgeon%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EAesop%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 62,
+    "title": "Lips too chilled",
+    "author": "Matsuo Basho",
+    "isbn": "9780141391062",
+    "year": 1694,
+    "description": "A compact classic centered on Lips too chilled, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "haunting",
+      "philosophical"
+    ],
+    "tags": [
+      "poetry",
+      "love"
+    ],
+    "intensity": 7,
+    "weirdness": 5,
+    "cover": "https://covers.openlibrary.org/b/id/12963375-L.jpg"
+  },
+  {
+    "id": 63,
+    "title": "The Night is Darkening Round Me",
+    "author": "Emily Bronte",
+    "isbn": "9780141391063",
+    "year": 1731,
+    "description": "A compact classic centered on The Night is Darkening Round Me, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "wry",
+      "tender"
+    ],
+    "tags": [
+      "politics",
+      "war"
+    ],
+    "intensity": 10,
+    "weirdness": 2,
+    "cover": "https://covers.openlibrary.org/b/id/11094348-L.jpg"
+  },
+  {
+    "id": 64,
+    "title": "To-morrow",
+    "author": "Joseph Conrad",
+    "isbn": "9780141391064",
+    "year": 1768,
+    "description": "A compact classic centered on To-morrow, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "dreamy",
+      "grim"
+    ],
+    "tags": [
+      "folklore",
+      "society"
+    ],
+    "intensity": 3,
+    "weirdness": 9,
+    "cover": "https://m.media-amazon.com/images/I/61x2DzqIXTL._UF1000,1000_QL80_.jpg"
+  },
+  {
+    "id": 65,
+    "title": "The Voyage of Sir Francis Drake Around the Whole Globe",
+    "author": "Richard Hakluyt",
+    "isbn": "9780141391065",
+    "year": 1805,
+    "description": "A compact classic centered on The Voyage of Sir Francis Drake Around the Whole Globe, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "philosophical",
+      "playful"
+    ],
+    "tags": [
+      "ghost",
+      "fable"
+    ],
+    "intensity": 6,
+    "weirdness": 6,
+    "cover": "https://covers.openlibrary.org/b/id/11740283-L.jpg"
+  },
+  {
+    "id": 66,
+    "title": "A Pair of Silk Stockings",
+    "author": "Kate Chopin",
+    "isbn": "9780141391066",
+    "year": 1842,
+    "description": "A compact classic centered on A Pair of Silk Stockings, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "tender",
+      "mystical"
+    ],
+    "tags": [
+      "travel",
+      "tragedy"
+    ],
+    "intensity": 9,
+    "weirdness": 3,
+    "cover": "https://covers.openlibrary.org/b/id/8750745-L.jpg"
+  },
+  {
+    "id": 67,
+    "title": "It was snowing butterflies",
+    "author": "Charles Darwin",
+    "isbn": "9780141391067",
+    "year": 1879,
+    "description": "A compact classic centered on It was snowing butterflies, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "grim",
+      "melancholic"
+    ],
+    "tags": [
+      "love",
+      "myth"
+    ],
+    "intensity": 2,
+    "weirdness": 10,
+    "cover": "https://covers.openlibrary.org/b/id/7902063-L.jpg"
+  },
+  {
+    "id": 68,
+    "title": "The Robber Bridegroom",
+    "author": "Brothers Grimm",
+    "isbn": "9780141391068",
+    "year": 1916,
+    "description": "A compact classic centered on The Robber Bridegroom, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "playful",
+      "rebellious"
+    ],
+    "tags": [
+      "war",
+      "satire"
+    ],
+    "intensity": 5,
+    "weirdness": 7,
+    "cover": "https://covers.openlibrary.org/b/id/8762087-L.jpg"
+  },
+  {
+    "id": 69,
+    "title": "I Hate and I Love",
+    "author": "Catullus",
+    "isbn": "9780141391069",
+    "year": 1953,
+    "description": "A compact classic centered on I Hate and I Love, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "mystical",
+      "haunting"
+    ],
+    "tags": [
+      "society",
+      "poetry"
+    ],
+    "intensity": 8,
+    "weirdness": 4,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EI%20Hate%20and%20I%20Love%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3ECatullus%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 70,
+    "title": "Circe and the Cyclops",
+    "author": "Homer",
+    "isbn": "9780141391070",
+    "year": 1990,
+    "description": "A compact classic centered on Circe and the Cyclops, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "melancholic",
+      "wry"
+    ],
+    "tags": [
+      "fable",
+      "politics"
+    ],
+    "intensity": 1,
+    "weirdness": 1,
+    "cover": "https://covers.openlibrary.org/b/id/11604498-L.jpg"
+  },
+  {
+    "id": 71,
+    "title": "Il Duro",
+    "author": "D. H. Lawrence",
+    "isbn": "9780141391071",
+    "year": 727,
+    "description": "A compact classic centered on Il Duro, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "rebellious",
+      "dreamy"
+    ],
+    "tags": [
+      "tragedy",
+      "folklore"
+    ],
+    "intensity": 4,
+    "weirdness": 8,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EIl%20Duro%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3ED.%20H.%20Lawrence%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 72,
+    "title": "Miss Brill",
+    "author": "Katherine Mansfield",
+    "isbn": "9780141391072",
+    "year": 764,
+    "description": "A compact classic centered on Miss Brill, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "haunting",
+      "philosophical"
+    ],
+    "tags": [
+      "myth",
+      "ghost"
+    ],
+    "intensity": 7,
+    "weirdness": 5,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EMiss%20Brill%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EKatherine%20Mansfield%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 73,
+    "title": "The Fall of Icarus",
+    "author": "Ovid",
+    "isbn": "9780141391073",
+    "year": 801,
+    "description": "A compact classic centered on The Fall of Icarus, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "wry",
+      "tender"
+    ],
+    "tags": [
+      "satire",
+      "travel"
+    ],
+    "intensity": 10,
+    "weirdness": 2,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThe%20Fall%20of%20Icarus%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EOvid%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 74,
+    "title": "Come Close",
+    "author": "Sappho",
+    "isbn": "9780141391074",
+    "year": 838,
+    "description": "A compact classic centered on Come Close, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "dreamy",
+      "grim"
+    ],
+    "tags": [
+      "poetry",
+      "love"
+    ],
+    "intensity": 3,
+    "weirdness": 9,
+    "cover": "https://covers.openlibrary.org/b/id/8944896-L.jpg"
+  },
+  {
+    "id": 75,
+    "title": "Kasyan from the Beautiful Lands",
+    "author": "Ivan Turgenev",
+    "isbn": "9780141391075",
+    "year": 875,
+    "description": "A compact classic centered on Kasyan from the Beautiful Lands, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "philosophical",
+      "playful"
+    ],
+    "tags": [
+      "politics",
+      "war"
+    ],
+    "intensity": 6,
+    "weirdness": 6,
+    "cover": "https://covers.openlibrary.org/b/id/8944947-L.jpg"
+  },
+  {
+    "id": 76,
+    "title": "O Cruel Alexis",
+    "author": "Virgil",
+    "isbn": "9780141391076",
+    "year": 912,
+    "description": "A compact classic centered on O Cruel Alexis, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "tender",
+      "mystical"
+    ],
+    "tags": [
+      "folklore",
+      "society"
+    ],
+    "intensity": 9,
+    "weirdness": 3,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EO%20Cruel%20Alexis%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EVirgil%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 77,
+    "title": "A Slip under the Microscope",
+    "author": "H. G. Wells",
+    "isbn": "9780141391077",
+    "year": 949,
+    "description": "A compact classic centered on A Slip under the Microscope, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "grim",
+      "melancholic"
+    ],
+    "tags": [
+      "ghost",
+      "fable"
+    ],
+    "intensity": 2,
+    "weirdness": 10,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EA%20Slip%20under%20the%20Microscope%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EH.%20G.%20Wells%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 78,
+    "title": "The Madness of Cambyses",
+    "author": "Herodotus",
+    "isbn": "9780141391078",
+    "year": 986,
+    "description": "A compact classic centered on The Madness of Cambyses, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "playful",
+      "rebellious"
+    ],
+    "tags": [
+      "travel",
+      "tragedy"
+    ],
+    "intensity": 5,
+    "weirdness": 7,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3EThe%20Madness%20of%20Cambyses%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EHerodotus%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 79,
+    "title": "Speaking of Siva",
+    "author": "Anon",
+    "isbn": "9780141391079",
+    "year": 1023,
+    "description": "A compact classic centered on Speaking of Siva, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "mystical",
+      "haunting"
+    ],
+    "tags": [
+      "love",
+      "myth"
+    ],
+    "intensity": 8,
+    "weirdness": 4,
+    "cover": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20300%20450'%3E%0A%20%20%3Crect%20width%3D'300'%20height%3D'450'%20fill%3D'%23000'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'0'%20width%3D'300'%20height%3D'28'%20fill%3D'%23f26419'%2F%3E%0A%20%20%3Crect%20x%3D'0'%20y%3D'420'%20width%3D'300'%20height%3D'30'%20fill%3D'%23101010'%2F%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'95'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3EPENGUIN%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'24'%20y%3D'130'%20fill%3D'%23f5f5f5'%20font-size%3D'24'%20font-family%3D'Georgia%2C%20serif'%3ELITTLE%20BLACK%3C%2Ftext%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'176'%20width%3D'252'%20height%3D'160'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23ffffff%3Bfont-size%3A24px%3Bline-height%3A1.18%3Bfont-family%3AGeorgia%2Cserif%3B'%3ESpeaking%20of%20Siva%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%20%20%3CforeignObject%20x%3D'24'%20y%3D'356'%20width%3D'252'%20height%3D'52'%3E%0A%20%20%20%20%3Cdiv%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F1999%2Fxhtml'%20style%3D'color%3A%23b5b5b5%3Bfont-size%3A16px%3Bline-height%3A1.2%3Bfont-family%3AArial%2Csans-serif%3B'%3EAnon%3C%2Fdiv%3E%0A%20%20%3C%2FforeignObject%3E%0A%3C%2Fsvg%3E"
+  },
+  {
+    "id": 80,
+    "title": "The Dhammapada",
+    "author": "Anon",
+    "isbn": "9780141391080",
+    "year": 1060,
+    "description": "A compact classic centered on The Dhammapada, balancing sharp ideas with vivid scenes. Ideal for a quick, intense literary session.",
+    "moods": [
+      "melancholic",
+      "wry"
+    ],
+    "tags": [
+      "war",
+      "satire"
+    ],
+    "intensity": 1,
+    "weirdness": 1,
+    "cover": "https://covers.openlibrary.org/b/id/8866107-L.jpg"
+  }
+]
